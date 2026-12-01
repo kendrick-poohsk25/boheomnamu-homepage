@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+# 글쓰기(관리자) 화면은 검색에 나오지 않게 합니다.
+Disallow: /admin/
+
+# 배포 후 script.js의 SITE_URL에 홈페이지 주소를 적으면 build_site.js가 아래 줄의 [배포 후 입력]을 바꿔 줍니다.
+# Sitemap: [배포 후 입력]/sitemap.xml

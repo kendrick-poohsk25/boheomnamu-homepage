@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 배포 후 [배포 후 입력]을 홈페이지 주소로 모두 바꾸세요. 예: https://example.com -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>[배포 후 입력]/</loc></url>
+  <url><loc>[배포 후 입력]/about.html</loc></url>
+  <url><loc>[배포 후 입력]/expert.html</loc></url>
+  <url><loc>[배포 후 입력]/services.html</loc></url>
+  <url><loc>[배포 후 입력]/consulting.html</loc></url>
+  <url><loc>[배포 후 입력]/proposal.html</loc></url>
+  <url><loc>[배포 후 입력]/coverage.html</loc></url>
+  <url><loc>[배포 후 입력]/reviews.html</loc></url>
+  <url><loc>[배포 후 입력]/faq.html</loc></url>
+  <url><loc>[배포 후 입력]/contact.html</loc></url>
+</urlset>
